@@ -31,6 +31,3 @@ updates:
       interval: "weekly"
     reviewers:
       - "XpycTee"
-    labels:
-      - "dependencies"
-      - "github-actions"
